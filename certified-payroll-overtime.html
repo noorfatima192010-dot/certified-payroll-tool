@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Calculate Overtime on Certified Payroll (WH-347 Guide)</title>
+<meta name="description" content="Learn how to calculate overtime on certified payroll under Davis-Bacon rules, with a worked example and tips for filling in the O and S rows on Form WH-347.">
+<link rel="canonical" href="https://certified-payroll-tool.pages.dev/certified-payroll-overtime">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Calculate Overtime on Certified Payroll (WH-347 Guide)">
+<meta property="og:description" content="Learn how to calculate overtime on certified payroll under Davis-Bacon rules, with a worked example and tips for filling in the O and S rows on Form WH-347.">
+<meta property="og:url" content="https://certified-payroll-tool.pages.dev/certified-payroll-overtime">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Source+Serif+4:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to Calculate Overtime on Certified Payroll", "description": "Learn how to calculate overtime on certified payroll under Davis-Bacon rules, with a worked example and tips for filling in the O and S rows on Form WH-347.", "mainEntityOfPage": "https://certified-payroll-tool.pages.dev/certified-payroll-overtime", "inLanguage": "en-US"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is overtime required on every certified payroll job?", "acceptedAnswer": {"@type": "Answer", "text": "Federal law requires it for covered laborers and mechanics over 40 hours in a workweek. Always check your contract and any state or union rules too."}}, {"@type": "Question", "name": "Do I use the prevailing wage rate or my worker's actual rate for overtime?", "acceptedAnswer": {"@type": "Answer", "text": "Use whichever is higher: the rate you actually pay, or the prevailing rate for the classification."}}, {"@type": "Question", "name": "Does fringe benefit pay count toward overtime?", "acceptedAnswer": {"@type": "Answer", "text": "Contributions to bona fide plans are generally excluded from the regular rate. Fringes paid in cash generally are included. Confirm with your contract."}}]}]}</script>
+<style>
+:root{--ink:#1b2733;--muted:#56626e;--bg:#fff;--soft:#f1f4f7;--line:#d7dde3;--blue:#1f4e79;--hi:#f5c400;--hi-ink:#1b2733}
+@media(prefers-color-scheme:dark){:root{--ink:#e8edf2;--muted:#a3afbb;--bg:#10161d;--soft:#18212b;--line:#2b3744;--blue:#8fc0ec;--hi:#f5c400;--hi-ink:#1b2733}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.7 'Source Serif 4',Georgia,serif}
+header{border-bottom:3px solid var(--hi)}
+.bar{max-width:46rem;margin:0 auto;padding:.9rem 1.25rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Barlow Semi Condensed',system-ui,sans-serif}
+.bar a{color:var(--ink);text-decoration:none;font-weight:700;font-size:1.15rem}
+.bar a.tool{background:var(--hi);color:var(--hi-ink);padding:.4rem .9rem;border-radius:4px;font-size:1rem}
+main{max-width:46rem;margin:0 auto;padding:2rem 1.25rem 3rem}
+h1,h2{font-family:'Barlow Semi Condensed',system-ui,sans-serif;line-height:1.15;margin:0}
+h1{font-size:clamp(2rem,6vw,3rem);font-weight:700;margin-bottom:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.4rem 0 .6rem;color:var(--blue)}
+.lede{font-size:1.25rem;color:var(--muted);margin:0 0 1.5rem}
+p,li{max-width:68ch}li{margin:.35rem 0}
+a{color:var(--blue)}
+.cta{background:var(--soft);border-left:6px solid var(--hi);padding:1.25rem 1.5rem;margin:2.5rem 0;border-radius:0 6px 6px 0}
+.cta p{margin:0 0 .9rem}
+.btn{display:inline-block;background:var(--hi);color:var(--hi-ink);font:700 1.05rem 'Barlow Semi Condensed',system-ui,sans-serif;padding:.65rem 1.2rem;border-radius:4px;text-decoration:none}
+.btn:hover{filter:brightness(.95)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.faq dt{font-weight:700;margin-top:1.1rem}.faq dd{margin:.2rem 0 0}
+.more ul{padding-left:1.2rem}
+.note{font-size:.95rem;color:var(--muted);border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1rem}
+footer{border-top:1px solid var(--line);font:.95rem 'Barlow Semi Condensed',system-ui,sans-serif;color:var(--muted)}
+footer div{max-width:46rem;margin:0 auto;padding:1.2rem 1.25rem}
+</style>
+</head>
+<body>
+<header><div class="bar"><a href="/">Certified Payroll WH-347</a><a class="tool" href="/">Free generator</a></div></header>
+<main>
+<article>
+<h1>How to Calculate Overtime on Certified Payroll</h1>
+<p class="lede">Overtime is one of the most common places small contractors slip on certified payroll. Get it wrong and your payroll can be rejected, or you can owe back wages. Here is how overtime works on Davis-Bacon jobs and how to show it on Form WH-347.</p>
+<h2>The basic overtime rule</h2>
+<p>On federally funded construction projects covered by Davis-Bacon, laborers and mechanics must be paid at least one and one-half times their regular rate for all hours worked over 40 in a workweek. This comes from the Contract Work Hours and Safety Standards Act (CWHSSA), which applies alongside the prevailing wage requirement.</p>
+<ul>
+<li><strong>The 40-hour threshold is weekly, not daily.</strong> Ten hours on a Monday does not trigger overtime by itself under federal rules. (Your state or union agreement may add daily overtime, so check your contract.)</li>
+<li><strong>All hours count.</strong> Hours the worker puts in on other jobs, including non-federal ones, count toward the 40 for that workweek.</li>
+</ul>
+<h2>Step 1: Find the correct base rate</h2>
+<p>Start with the basic hourly rate in the wage determination for the worker's classification. If you pay the worker more than that rate, overtime is based on the higher rate you actually pay.</p>
+<h2>Step 2: Calculate the overtime rate</h2>
+<p>Overtime rate = basic hourly rate x 1.5. When fringe benefits go into bona fide plans (health insurance, retirement and so on), the overtime premium is generally figured on the basic rate only. If part of the fringe is paid to the worker in cash, that cash can become part of the regular rate used for overtime, so confirm the treatment in your contract or with your contracting officer.</p>
+<h2>Step 3: A worked example</h2>
+<p>A carpenter has a prevailing basic rate of $30.00 per hour and a $10.00 per hour fringe paid into bona fide plans. The carpenter works 46 hours this week.</p>
+<ul>
+<li>Straight time: 40 x $30.00 = $1,200.00</li>
+<li>Overtime rate: $30.00 x 1.5 = $45.00</li>
+<li>Overtime pay: 6 x $45.00 = $270.00</li>
+<li><strong>Gross wages: $1,470.00</strong></li>
+<li>Fringe contributions: 46 hours x $10.00 = $460.00, paid to the plans</li>
+</ul>
+<p>The fringe is still owed for every hour worked, including overtime hours, unless the plan or the wage determination says otherwise.</p>
+<h2>Step 4: Show it correctly on Form WH-347</h2>
+<p>Form WH-347 gives each worker two rows in the hours section: an <strong>O</strong> row for overtime hours and an <strong>S</strong> row for straight-time hours. Enter hours by day in each row, then show total hours, rate of pay and gross amount earned. Use the overtime rate on the O row and the straight rate on the S row. A generator that splits hours automatically removes most of the arithmetic errors that cause rejected payrolls.</p>
+<h2>Common overtime mistakes</h2>
+<ul>
+<li>Paying overtime on the wrong base rate</li>
+<li>Forgetting hours worked on other projects that same week</li>
+<li>Entering all hours on the S row and skipping the O row</li>
+<li>Figuring overtime on the full package (wage plus fringe) when the fringe goes into a plan</li>
+<li>Rounding the overtime rate inconsistently</li>
+</ul>
+<div class="cta"><p>Skip the manual math. Enter your hours in the free WH-347 generator and it splits straight time and overtime for you.</p><a class="btn" href="/">Open the free WH-347 generator</a></div>
+<h2>Frequently asked questions</h2>
+<dl class="faq"><dt>Is overtime required on every certified payroll job?</dt><dd>Federal law requires it for covered laborers and mechanics over 40 hours in a workweek. Always check your contract and any state or union rules too.</dd><dt>Do I use the prevailing wage rate or my worker's actual rate for overtime?</dt><dd>Use whichever is higher: the rate you actually pay, or the prevailing rate for the classification.</dd><dt>Does fringe benefit pay count toward overtime?</dt><dd>Contributions to bona fide plans are generally excluded from the regular rate. Fringes paid in cash generally are included. Confirm with your contract.</dd></dl>
+<section class="more"><h2>Keep reading</h2><ul><li><a href="/wh-347-statement-of-compliance">WH-347 Statement of Compliance Explained</a></li><li><a href="/certified-payroll-requirements-subcontractors">Certified Payroll Requirements for Subcontractors</a></li></ul></section>
+<p class="note">This article is general information, not legal advice. Check your contract and wage determination for the rules that apply to your project.</p>
+</article>
+</main>
+<footer><div>Certified Payroll WH-347 Generator &middot; Free, no signup required</div></footer>
+</body>
+</html>
