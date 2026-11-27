@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://certified-payroll-tool.pages.dev/sitemap.xml
