@@ -30,6 +30,65 @@
   .site-link { text-decoration: underline; }
   .site-link:hover { color: #b45309; }
 </style>
+  <script>try{var t=localStorage.getItem('wh347_theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
+<style id="dark-theme">
+html.dark{color-scheme:dark}
+html.dark body.bg-slate-100{background:#0a0a0a;color:#ededed}
+/* surfaces */
+html.dark .bg-white{background:#141414}
+html.dark .bg-slate-50{background:#181818}
+html.dark .bg-slate-100{background:#1c1c1c}
+html.dark .bg-slate-800{background:#171717}
+html.dark .bg-slate-900{background:#262626;box-shadow:inset 0 0 0 1px #3a3a3a}
+html.dark header.bg-slate-900{background:#000;box-shadow:none;border-bottom:1px solid #262626}
+html.dark tfoot.bg-slate-900{background:#1f1f1f;box-shadow:none}
+html.dark img.bg-white{background:#fff}
+html.dark #payTable tbody.emp:nth-of-type(even){background:#181818}
+html.dark .hover\:bg-slate-50:hover,html.dark .hover\:bg-white:hover{background:#1f1f1f}
+html.dark .hover\:bg-slate-700:hover{background:#383838}
+html.dark .hover\:bg-red-50:hover{background:#2a1212}
+/* tinted panels */
+html.dark .bg-sky-50{background:#0f1a22}
+html.dark .bg-gradient-to-br{background-image:none;background-color:#0f1a22}
+html.dark .bg-amber-50{background:#241c0a}
+html.dark .bg-indigo-50{background:#14162b}
+html.dark .bg-red-50{background:#2a1515}
+html.dark .bg-emerald-100{background:#052e1d}
+html.dark .bg-amber-100{background:#2a1f06}
+html.dark .bg-red-100{background:#2d1010}
+html.dark .bg-sky-100{background:#0c2331}
+/* text */
+html.dark .text-slate-900{color:#f5f5f5}
+html.dark .text-slate-800{color:#ededed}
+html.dark .text-slate-700{color:#d4d4d4}
+html.dark .text-slate-600{color:#b4b4b8}
+html.dark .text-slate-500{color:#9a9aa0}
+html.dark .text-slate-400{color:#85858c}
+html.dark .bg-amber-500.text-slate-900,html.dark .bg-amber-400.text-slate-900{color:#0a0a0a}
+html.dark .text-emerald-800{color:#6ee7b7}
+html.dark .text-emerald-700,html.dark .text-emerald-600{color:#34d399}
+html.dark .text-red-800,html.dark .text-red-700,html.dark .text-red-600{color:#f87171}
+html.dark .text-amber-800,html.dark .text-amber-700,html.dark .text-amber-600{color:#fbbf24}
+html.dark .text-sky-800,html.dark .text-sky-700{color:#7dd3fc}
+html.dark .hover\:text-slate-700:hover,html.dark .hover\:text-slate-800:hover{color:#fff}
+html.dark .hover\:text-red-600:hover,html.dark .hover\:text-red-800:hover{color:#fca5a5}
+html.dark .hover\:text-amber-700:hover,html.dark .site-link:hover{color:#fbbf24}
+/* borders */
+html.dark .border-slate-100{border-color:#222}
+html.dark .border-slate-200{border-color:#2b2b2b}
+html.dark .border-slate-300,html.dark .border-slate-600{border-color:#3a3a3a}
+html.dark .border-slate-700,html.dark .border-slate-800{border-color:#2e2e2e}
+html.dark .border-sky-200{border-color:#1e3a4d}
+html.dark .border-sky-300{border-color:#1d6a94}
+html.dark .border-indigo-200{border-color:#2e3263}
+html.dark .border-emerald-200{border-color:#14532d}
+html.dark .border-red-200,html.dark .border-red-300{border-color:#7f1d1d}
+html.dark .ring-emerald-200{--tw-ring-color:#14532d}
+/* form fields */
+html.dark :where(input:not([type=checkbox]):not([type=file]),select,textarea){background-color:#0d0d0d;color:#ededed;border-color:#3a3a3a}
+html.dark ::placeholder{color:#71717a}
+html.dark select option{background:#141414;color:#ededed}
+</style>
 </head>
 <body class="bg-slate-100 text-slate-800 min-h-screen">
 <noscript><div style="background:#fef2f2;color:#991b1b;padding:12px;text-align:center">This tool needs JavaScript. Please enable it in your browser.</div></noscript>
@@ -47,6 +106,7 @@
         <label for="profileSwitcher" class="text-xs text-slate-300">Profile</label>
         <select id="profileSwitcher" class="bg-slate-800 border border-slate-600 text-white text-sm rounded-lg px-3 py-2.5 max-w-[210px] focus:outline-none focus:ring-2 focus:ring-amber-400"></select>
       </div>
+            <button id="themeBtn" type="button" class="bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-semibold px-3 py-3 rounded-lg transition" aria-label="Switch theme">🌙</button>
       <button id="manageProfilesBtn" type="button" class="flex items-center gap-2 bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-semibold px-4 py-3 rounded-lg transition">
         <span>📂 Manage Multiple Profiles</span>
         <span id="proBadge" class="text-[10px] font-bold tracking-wider bg-amber-500 text-slate-900 rounded px-1.5 py-0.5">PRO</span>
@@ -2863,6 +2923,26 @@ Robert Chen,4432,Journeyman Electrician,48.50,0,8,8,8,8,10,0</pre>
   revalidate();
   startSync();
   if (signupReady() && !isJoined()) $('joinCard').classList.remove('hidden');
+})();
+</script>
+  <script>
+(function(){
+  var b=document.getElementById('themeBtn'); if(!b) return;
+  var root=document.documentElement;
+  function sync(){
+    var d=root.classList.contains('dark');
+    b.textContent=d?'☀️':'🌙';
+    b.setAttribute('aria-pressed',d);
+    b.title=d?'Switch to light theme':'Switch to dark theme';
+    var m=document.querySelector('meta[name="theme-color"]');
+    if(m) m.setAttribute('content',d?'#000000':'#0f172a');
+  }
+  b.addEventListener('click',function(){
+    var d=root.classList.toggle('dark');
+    try{localStorage.setItem('wh347_theme',d?'dark':'light')}catch(e){}
+    sync();
+  });
+  sync();
 })();
 </script>
 </body>
